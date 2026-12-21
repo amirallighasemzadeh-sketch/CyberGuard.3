@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial;
+            background-color: #0b1422;
+            color: white;
+        }
+
+        header {
+            background-color: #142338;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            color: #00c8e8;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #00c8e8;
+        }
+
+        .main {
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .main h1 {
+            font-size: 38px;
+            color: #00c8e8;
+        }
+
+        .main p {
+            color: #c5ced8;
+            line-height: 2;
+            font-size: 17px;
+        }
+
+        button {
+            background-color: #00c8e8;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .services {
+            background-color: #142338;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .boxes {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .box {
+            background-color: #1d3049;
+            padding: 25px;
+            width: 220px;
+            border-radius: 8px;
+        }
+
+        .box h3 {
+            color: #00c8e8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #aaa;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .boxes {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .main h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">CyberGuard</div>
+
+        <nav>
+            <a href="#home">خانه</a>
+            <a href="#services">خدمات</a>
+            <a href="#about">درباره ما</a>
+        </nav>
+    </header>
+
+    <section class="main" id="home">
+        <h1>به CyberGuard خوش آمدید</h1>
+
+        <p>
+            دنیای دیجیتال هر روز در حال پیشرفت است.
+            <br>
+            امنیت اطلاعات و محافظت از داده ها اهمیت زیادی دارد.
+            <br>
+            در این سایت با مفاهیم امنیت سایبری آشنا می شوید.
+        </p>
+
+        <button onclick="showMessage()">بیشتر بدانید</button>
+    </section>
+
+    <section class="services" id="services">
+        <h2>موضوعات امنیت سایبری</h2>
+
+        <div class="boxes">
+
+            <div class="box">
+                <h3>امنیت شبکه</h3>
+                <p>آشنایی با روش های محافظت از شبکه های کامپیوتری.</p>
+            </div>
+
+            <div class="box">
+                <h3>هک اخلاقی</h3>
+                <p>بررسی روش های شناسایی مشکلات امنیتی سیستم ها.</p>
+            </div>
+
+            <div class="box">
+                <h3>امنیت اطلاعات</h3>
+                <p>محافظت از اطلاعات شخصی در فضای اینترنت.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="main" id="about">
+        <h2>درباره CyberGuard</h2>
+        <p>
+            هدف ما افزایش آگاهی درباره امنیت سایبری
+            و استفاده امن تر از اینترنت است.
+        </p>
+    </section>
+
+    <footer>
+        <p>تمام حقوق برای CyberGuard محفوظ است.</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("به دنیای امنیت سایبری خوش آمدید!");
+        }
+    </script>
+
+</body>
+</html>
